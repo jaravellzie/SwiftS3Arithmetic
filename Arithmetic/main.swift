@@ -1,8 +1,9 @@
 import Foundation
+func dash() -> Void {
+    print("-----")
+}
 
-print("Hello, World!")
-
-
+print(dash())
 func add(x: Int,y: Int) -> String {
      "\(x) + \(y) = \(x+y)"
 }
@@ -16,23 +17,23 @@ func multiply(x: Int,y: Int) -> String {
 }
 
 func divide(x: Int,y: Int) -> String {
-    y == 0 ? "divide by zero error!" : "\(x) / \(y) = \(x/y)"
-//    if y == 0 {
-//        return "divide by zero error!"
-//    }
-//    else{
-//        return "\(x) / \(y) = \(x/y)"
-//    }
+    //y == 0 ? "divide by zero error!" : "\(x) / \(y) = \(x/y)"
+    if y == 0 {
+        return "divide by zero error!"
+    }
+    else{
+        return "\(x) / \(y) = \(x/y)"
+    }
 }
 
 func modulo(x: Int,y: Int) -> String {
-    y == 0 ?  "divide by zero error!" : "\(x) modulo \(y) = \(x%y)"
-//    if y == 0{
-//        return "divide by zero error!"
-//    }
-//    else{
-//        return "\(x) modulo \(y) = \(x%y)"
-//    }
+    //y == 0 ? "divide by zero error!" : "\(x) modulo \(y) = \(x%y)"
+    if y == 0{
+        return "divide by zero error!"
+    }
+    else{
+        return "\(x) modulo \(y) = \(x%y)"
+    }
 }
 
 
