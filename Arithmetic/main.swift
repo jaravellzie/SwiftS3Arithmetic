@@ -1,6 +1,6 @@
 import Foundation
 func dash() -> Void {
-    print("-----")
+    print("------")
 }
 
 print(dash())
