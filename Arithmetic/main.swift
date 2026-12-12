@@ -25,7 +25,7 @@ func divide(x: Int,y: Int) -> String {
         return "\(x) / \(y) = \(x/y)"
     }
 }
-
+//
 func modulo(x: Int,y: Int) -> String {
     //y == 0 ? "divide by zero error!" : "\(x) modulo \(y) = \(x%y)"
     if y == 0{
